@@ -44,8 +44,7 @@ and angled conditions, enabling faster emergency response.
 8. Result logged with timestamp and confidence score
 
 ## Results
-Tested on 5 images and live camera (day + night conditions):
-
+Tested on 5 sample images sourced from Google Images and live camera (day + night conditions):
 | Image    | Lighting | Plate Detected | Confidence |
 |----------|----------|----------------|------------|
 | car.jpg  | day      | Not detected   | -          |
@@ -85,7 +84,6 @@ Key findings:
 - Press Q — quit
 
 ## Project By
-Bhavani B — Data Analytics Enthusiast  
-Originally developed during Tata Technologies internship  
+Bhavani B   
 Enhanced with real-time detection, low light enhancement,  
 and perspective transform
