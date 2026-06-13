@@ -1,0 +1,12 @@
+Timestamp,Image,Plate,Lighting,Confidence
+2026-06-13 16:46:25,car 3.jpg,UNREADABLE,night,0
+2026-06-13 16:52:57,car.jpg,UNREADABLE,day,0
+2026-06-13 16:53:28,car 2.jpg,MPO9CU0092,day,0.58
+2026-06-13 16:53:57,car 3.jpg,UNREADABLE,night,0
+2026-06-13 16:54:19,car 4.jpg,KLG1CA2555,night,0.66
+2026-06-13 16:54:45,car 5.jpg,"""Cho= BJO699",day,0.35
+2026-06-13 17:04:50,car.jpg,UNREADABLE,day,0
+2026-06-13 17:05:05,car 2.jpg,MPO9CUO09Z,day,0.44
+2026-06-13 17:05:24,car 3.jpg,UNREADABLE,night,0
+2026-06-13 17:05:42,car 4.jpg,KLG1CA2555,night,0.82
+2026-06-13 17:05:57,car 5.jpg,'CHO0BJO699,day,0.42
